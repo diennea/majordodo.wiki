@@ -19,7 +19,7 @@ An example can be useful in order to understand:
 - 2 workers are configured to take tasks for group 'poor' and then for group 'gold'
 
 This kind of configuration will give more power to 'gold' users.
-When a task is submitted to the broker 
-
+When a task is submitted to the broker it is assigner to an user, let's suppose that is a 'poor' user. The tasks remaining in the system for some time, because 'poor' users are less resources and so this impose a little bit of "latency".
+If the user is promoted to the 'gold' group automatically his tasks are assigned to the 'gold' group and then the waiting tasks gets processed immediately
 
 
