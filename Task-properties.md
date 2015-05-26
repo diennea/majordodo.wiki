@@ -1,4 +1,4 @@
-## Task properties:
+## Task properties
 - taskid: unique id of the task (java 64bit signed long)
 - submissionts: timestamp of the submission of the task to the broker
 - lastmodifiedts: timestamp of the last modifiation of the status of the task
