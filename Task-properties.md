@@ -19,7 +19,7 @@ This is the lifecycle of a Task
 - "cancelled": Task never run, expired (or manually   
 - "needs_recovery":The worker which was executing the task crashed, task is waiting for recovery
 
- Every task stats from the "waiting" status, possible transitions are:
+Every task stats from the "waiting" status, possible transitions are:
    - waiting -> running
    - waiting -> cancelled
    - running -> failed
