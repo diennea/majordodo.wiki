@@ -27,4 +27,4 @@ Errors are of two types:
 - exception during the execution
 - crash of the worker which is executing the task
 
-Upon and error the task usuallly gets re-scheduled, eventually checking for 'deadline' and 'maxattempts' 
+Upon any error the task usuallly gets re-scheduled, eventually checking for 'deadline' and 'maxattempts' 
