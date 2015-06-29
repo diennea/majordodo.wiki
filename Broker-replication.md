@@ -34,6 +34,6 @@ Upon start there are three cases:
 
 bad special case: we are in a clustered setup, we are the leader, no snapshot exists, no ledgers exists.....?start a new system ?
 
-other special case: starting as a follower, latested snapshot is out-to-date....we need do download the lastest snapshot from the leader
+other special case: starting as a follower, latest snapshot is out-to-date....we need do download the lastest snapshot from the leader
 
-Checkpoints and ledgers a deleted after a given period of time, it will be a tunable configuration parameter, the admin must be sure that every broker does not remains
+Checkpoints and ledgers a deleted after a given period of time, it will be a tunable configuration parameter, the admin must be sure that every broker keep in synch with the log stream
