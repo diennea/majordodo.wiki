@@ -7,7 +7,7 @@
 - deadline: deadline timestamp, after this timestamp the task wil not be executed anymore
 - maxattempts: maximum number of execution attempt, 1 = execute at-most-once, 0=execute at least once (retry forever), other values...
 - attempts: number of actual attempts
-- executor: id of the last worker which was assigned to the task
+- workerId: id of the last worker which was assigned to the task
 - slot: see docs about 'slots'
 
 ## Task life cycle
@@ -27,4 +27,4 @@ Errors are of two types:
 - exception during the execution
 - crash of the worker which is executing the task
 
-Upon any error the task usuallly gets re-scheduled, eventually checking for 'deadline' and 'maxattempts' 
+Upon any error the task gets re-scheduled if 'deadline' and 'maxattempts' rules allow such recovery
