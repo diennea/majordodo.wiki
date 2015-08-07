@@ -2,6 +2,8 @@ Welcome to the Majordodo wiki!
 
 This wiki contains every design document and technical docs
 
+[Gesttings-started](Gesttings-started)
+
 [Broker-replication](Broker-replication)
 
 [Client-API](Client-API)
