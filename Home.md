@@ -2,7 +2,7 @@ Welcome to the Majordodo wiki!
 
 This wiki contains every design document and technical docs
 
-[Gesttings-started](Gesttings-started)
+[Getting-started](Getting-started)
 
 [Broker-replication](Broker-replication)
 
