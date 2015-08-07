@@ -24,10 +24,7 @@ When it is time to create a checkpoint a dump of the broker status if saved to t
 the sequence number (ledgerid + seqnumber) of the last entry of the log stream applied to the in memory status at the time of the snapshot
     
 
-Upon start a broker is a "follwer" and recovvers from snapshots directory and BK ledgers. Then it starts leader election. While in "follower" mode the broker tail the log and applies cchanges to its own copy of the view of the system. When a broker is elected as the leader than it opens the actual ledger (this operation will fence any other zombie broker...) and begins to acccept incamin requests from clients and from workers.
+Upon start a broker is a "follower" and recovers from snapshots directory and BK ledgers. Then it starts leader election. While in "follower" mode the broker "tails" the log and applies changes to its own copy of the view of the system. When a broker is elected as the leader than it opens the actual ledger (this operation will fence any other zombie broker...) and it begins to accept incoming  requests from clients and from workers.
 
-bad special case: we are in a clustered setup, we are the leader, no snapshot exists, no ledgers exists.....?start a new system ?
+when a new broker joins the cluster it looks on ZK for ledgers, and if the whole set of ledgers is still on BK  than it replays the whole logs, if not than it connects to the actual leader broker, downloads a snapshot and recovers from it
 
-other special case: starting as a follower, latest snapshot is out-to-date....we need do download the lastest snapshot from the leader
-
-Checkpoints and ledgers a deleted after a given period of time, it will be a tunable configuration parameter, the admin must be sure that every broker keep in synch with the log stream
