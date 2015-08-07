@@ -2,7 +2,7 @@
 
 In order to get started download the latest zip and unzip it to a directory. Only linux startup scripts are provided.
 
-Install the latest version of Java 8
+Install the latest version of Java 8, at set your JAVA_HOME env variable
 
 In order to start a broker run
 `bin/service broker start`
