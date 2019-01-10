@@ -1,6 +1,6 @@
 # Release guide
 
-Assume that your git 'origin' remote is http://github.com/diennea/herddb
+Assume that your git 'origin' remote is http://github.com/diennea/majordodo
 ```
 git remote -v
 ```
