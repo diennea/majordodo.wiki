@@ -75,7 +75,7 @@ From now you can expect:
 ## Deploy artifacts to Maven Central
 
 Checklist:
-- You need to have your OSSRH credentials written in settings.xml
+- You need to have your OSSRH token credentials (for https://central.sonatype.com/) written in settings.xml
 - You need to have a valid GPG Private Key
 
 
