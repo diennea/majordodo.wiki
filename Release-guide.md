@@ -1,6 +1,6 @@
 # Release guide
 
-Assume that your git 'origin' remote is http://github.com/diennea/majordodo
+Assume that your git 'origin' remote is https://github.com/diennea/majordodo
 ```
 git remote -v
 ```
@@ -29,7 +29,7 @@ RELEASE_DEVELOPMENT_VERSION=0.14.1-SNAPSHOT
 RELEASE_VERSION=0.14.0
 MASTER_DEVELOPMENT_VERSION=0.15.0-SNAPSHOT
 TAG=v$RELEASE_VERSION
-JAVA_HOME=~/dev/jdk-11
+JAVA_HOME=~/dev/jdk-17
 
 
 git checkout master
